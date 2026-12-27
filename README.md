@@ -35,6 +35,25 @@ Captured and analysed DNS queries and responses using Wireshark.
 **DNS Response**
 
 ![DNS Response](Lab-03-DNS-Traffic-Analysis/dns-response.png)
+## Lab 04 – HTTP Traffic Analysis
+
+Captured and analysed HTTP requests and responses using Wireshark.
+
+### Evidence
+
+**HTTP GET Request**
+
+![HTTP GET Request](Lab-04-HTTP-Traffic-Analysis/http-get-request.png)
+
+**HTTP Response**
+
+![HTTP Response](Lab-04-HTTP-Traffic-Analysis/http-response.png)
+
+### Key Learnings
+- HTTP GET request analysis
+- HTTP response status codes
+- HTTP headers inspection
+- Understanding HTTP 200 OK response
 
 ### Key Learnings
 - DNS domain name resolution
