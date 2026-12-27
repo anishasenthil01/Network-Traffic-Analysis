@@ -22,3 +22,22 @@ Captured and analysed TCP three-way handshake using Wireshark.
 - TCP SYN, SYN-ACK and ACK packets
 - Client-server connection establishment
 - TCP handshake before HTTP communication
+## Lab 03 – DNS Traffic Analysis
+
+Captured and analysed DNS queries and responses using Wireshark.
+
+### Evidence
+
+**DNS Query**
+
+![DNS Query](Lab-03-DNS-Traffic-Analysis/dns-query.png)
+
+**DNS Response**
+
+![DNS Response](Lab-03-DNS-Traffic-Analysis/dns-response.png)
+
+### Key Learnings
+- DNS domain name resolution
+- DNS Query and DNS Response
+- A and AAAA records
+- DNS packet analysis using Wireshark
