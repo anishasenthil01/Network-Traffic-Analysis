@@ -54,6 +54,30 @@ Captured and analysed HTTP requests and responses using Wireshark.
 - HTTP response status codes
 - HTTP headers inspection
 - Understanding HTTP 200 OK response
+- ## Lab 05 – UDP Traffic Analysis
+
+**Objective:** Capture and analyse UDP traffic using Wireshark.
+
+**Tools:** Wireshark, Windows PowerShell
+
+**Command:** `nslookup google.com`
+
+**Key Observations:**
+- DNS query: Source Port `53524` → Destination Port `53`
+- DNS response: Source Port `53` → Destination Port `53524`
+- Matching DNS Transaction ID: `0x0001`
+- Observed UDP-based DNS communication.
+
+**Key Learnings:**
+- Understood connectionless communication.
+- Analysed UDP source and destination ports.
+- Identified matching DNS query and response packets.
+
+**Evidence:**
+- [UDP DNS Query](Lab-05-UDP-Traffic-Analysis/udp-dns-query.png)
+- [UDP DNS Response](Lab-05-UDP-Traffic-Analysis/udp-dns-response.png)
+- [Lab Notes](Lab-05-UDP-Traffic-Analysis/notes.md)
+
 
 ### Key Learnings
 - DNS domain name resolution
