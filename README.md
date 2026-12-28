@@ -77,8 +77,6 @@ Captured and analysed HTTP requests and responses using Wireshark.
 - [UDP DNS Query](Lab-05-UDP-Traffic-Analysis/udp-dns-query.png)
 - [UDP DNS Response](Lab-05-UDP-Traffic-Analysis/udp-dns-response.png)
 - [Lab Notes](Lab-05-UDP-Traffic-Analysis/notes.md)
-
-
 ### Key Learnings
 - DNS domain name resolution
 - DNS Query and DNS Response
