@@ -73,10 +73,13 @@ Captured and analysed HTTP requests and responses using Wireshark.
 - Analysed UDP source and destination ports.
 - Identified matching DNS query and response packets.
 
-**Evidence:**
-- [UDP DNS Query](Lab-05-UDP-Traffic-Analysis/udp-dns-query.png)
-- [UDP DNS Response](Lab-05-UDP-Traffic-Analysis/udp-dns-response.png)
-- [Lab Notes](Lab-05-UDP-Traffic-Analysis/notes.md)
+### Evidence
+
+![UDP DNS Query](./Lab-05-UDP-Traffic-Analysis/udp-dns-query.png)
+
+![UDP DNS Response](./Lab-05-UDP-Traffic-Analysis/udp-dns-response.png)
+
+[View Lab Notes](./Lab-05-UDP-Traffic-Analysis/notes.md)
 ### Key Learnings
 - DNS domain name resolution
 - DNS Query and DNS Response
