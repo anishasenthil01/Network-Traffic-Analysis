@@ -120,4 +120,27 @@ Captured and analysed HTTP requests and responses using Wireshark.
 ![ARP Response](./Lab-06-IP-Address-Protocol-Analysis/arp-response.png)
 
 [View Lab Notes](./Lab-06-IP-Address-Protocol-Analysis/notes.md)
+## Lab 07 – Network Troubleshooting
+
+**Objective:** Perform basic network troubleshooting using Wireshark.
+
+**Tools:** Wireshark, Windows PowerShell
+
+**Commands:** `ping 8.8.8.8 -n 4`, `nslookup google.com`, `curl.exe http://example.com`
+
+### Observations
+- ICMP Echo Request and Echo Reply detected.
+- DNS query and response detected.
+- TCP three-way handshake observed.
+- No TCP retransmission, TCP RST, DHCP, DNS error, or ARP packets were observed during this capture.
+
+### Evidence
+
+![ICMP Connectivity](./Lab-07-Network-Troubleshooting/icmp-connectivity.png)
+
+![DNS Resolution](./Lab-07-Network-Troubleshooting/dns-resolution.png)
+
+![TCP Connection](./Lab-07-Network-Troubleshooting/tcp-connection.png)
+
+[View Lab Notes](./Lab-07-Network-Troubleshooting/notes.md)
 
