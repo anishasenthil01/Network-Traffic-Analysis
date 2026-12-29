@@ -85,3 +85,39 @@ Captured and analysed HTTP requests and responses using Wireshark.
 - DNS Query and DNS Response
 - A and AAAA records
 - DNS packet analysis using Wireshark
+- ## Lab 06 – IP Address & Protocol Analysis
+
+**Objective:** Analyse IPv4, ICMP and ARP traffic using Wireshark.
+
+**Tools:** Wireshark, Windows PowerShell
+
+**Command:** `ping 8.8.8.8 -n 4`
+
+### Key Observations
+
+- Source IP: `10.118.98.138`
+- Destination IP: `8.8.8.8`
+- ICMP Protocol Number: `1`
+- Echo Request TTL: `128`
+- Echo Reply TTL: `117`
+- IPv4 Header Length: `20 bytes`
+- IPv4 Total Length: `60 bytes`
+- Analysed ARP Request (Opcode 1) and ARP Reply (Opcode 2).
+- Observed IP-to-MAC address resolution.
+
+### Key Learnings
+
+- IPv4 packet structure and TTL.
+- ICMP Echo Request and Echo Reply.
+- ARP Request and Reply.
+- IP address and MAC address mapping.
+- Wireshark protocol analysis.
+
+### Evidence
+
+![ARP Request](./Lab-06-IP-Address-Protocol-Analysis/arp-request.png)
+
+![ARP Response](./Lab-06-IP-Address-Protocol-Analysis/arp-response.png)
+
+[View Lab Notes](./Lab-06-IP-Address-Protocol-Analysis/notes.md)
+
